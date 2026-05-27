@@ -1,0 +1,227 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+#container {
+    margin: 12px 60px;
+}
+/* Navbar ------------------------------------------------*/
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    margin-top: 10px;
+}
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    font-size: 18px;
+}
+nav ul a {
+    text-decoration: none;
+    color: black;
+}
+#nav2 ul {
+    transform: scale(1.2);
+}
+nav ul li {
+    transition: 0.3s;
+}
+nav ul li:hover {
+    transform: scale(1.1);
+    text-shadow: 1px 7px 15px gray;
+}
+#Logo-Name {
+    font-size: 29px;
+    margin-left: 50px;
+    font-weight: bolder;
+}
+nav img {
+    position: absolute;
+    top: 25px;
+}
+/* Navbar End------------------------------------------------*/
+
+/* Hero --------------------------------------------------*/
+
+#Hero {
+    background-image: url("/img/Hero.png");
+    height: 85vh;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding-right: 100px;
+}
+
+#Y-box {
+    background-color: #fff3e3;
+    width: 650px;
+    padding: 50px;
+    border-radius: 7px;
+}
+
+#Y-box h2 {
+    color: #b88d2f;
+    font-weight: bolder;
+    font-size: 38px;
+}
+#Buy-Now {
+    color: white;
+    background-color: #b88d2f;
+    border: none;
+    height: 60px;
+    width: 150px;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+#Buy-Now:hover {
+    transform: scale(1.1);
+    text-shadow: 1px 7px 15px #b88d2f;
+}
+/* Hero End --------------------------------------------------*/
+
+/* Browse-Section-------------------------------------------- */
+#B-Head {
+    padding: 10px;
+    margin-top: 15px;
+    text-align: center;
+}
+#B-Head h3 {
+    font-weight: bold;
+}
+#BS-icntr {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#Ibox {
+    transform: scale(0.9);
+    text-align: center;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+#Ibox h5 {
+    padding: 12px;
+}
+#Ibox img{
+    width: 100%;
+    display: block;
+}
+#Ibox:hover {
+    transform: scale(0.97);
+    box-shadow: 1px 7px 15px gray;
+    background-color: #b88d2f;
+    color: white;
+}
+/* Browse-Section End-------------------------------------------- */
+
+
+
+/* Our-Product ---------------------------------------------------*/
+#Our-Product h3 {
+    padding: 10px;
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#O-Product {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 40px 80px;
+}
+
+#product-info {
+    padding: 10px;
+    margin-top: 10px;
+}
+
+#O-Card {
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+#O-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+
+    transition: 0.3s;
+}
+#O-Card:hover {
+    transform: scale(1.1);
+}
+#O-Card:hover #O-overlay {
+    opacity: 1;
+}
+#O-Card:hover{
+    background-color: #b88d2f;
+    color: white;
+}
+#O-Card:hover img {
+    background-color: #b88d2f;
+}
+
+
+    #O-Card img {
+        width: 100%;
+        display: block;
+    }
+    #O-Product {
+        justify-items: center;
+    }
+    #O-Card {
+        text-align: center;
+    }
+
+
+#O-overlay button {
+    background: white;
+    color: #b88d2f;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+#O-overlay button:hover {
+    transform: scale(1.1);
+}
+#O-overlay button:focus {
+    translate: 0 5px;
+}
+#O-actions {
+    margin-top: 20px;
+
+    display: flex;
+    gap: 15px;
+
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#O-actions span:hover{
+    color: #ffae00;
+
+}
+#O-actions span:focus{
+    translate: 0px 5px;
+}
