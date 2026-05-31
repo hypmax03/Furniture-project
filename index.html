@@ -137,20 +137,159 @@
                     </div>
                 </div>
 
-                <div id="O-Card"></div>
+                <div id="O-Card">
+                    <div id="O-overlay">
+                        <button>Add to cart</button>
+                        <div id="O-actions">
+                            <span>Share</span>
+                            <span>Like</span>
+                        </div>
+                    </div>
+                    <img src="/img/Grifo.png" alt="">
+                    <div id="product-info">
+                        <h4>Grifo</h4>
+                        <p>Night lamp</p>
+                        <h5>Rp 1.500.000 </h5>
 
-                <div id="O-Card"></div>
+                    </div>
+                </div>
 
-                <div id="O-Card"></div>
+                <div id="O-Card">
+                    <div id="O-overlay">
+                        <button>Add to cart</button>
+                        <div id="O-actions">
+                            <span>Share</span>
+                            <span>Like</span>
+                        </div>
+                    </div>
+                    <img src="/img/muggo.png" alt="">
+                    <div id="product-info">
+                        <h4>Muggo</h4>
+                        <p>Small mug</p>
+                        <h5>Rp 150.000 </h5>
 
-                <div id="O-Card"></div>
+                    </div>
+                </div>
+
+                <div id="O-Card">
+                    <div id="O-overlay">
+                        <button>Add to cart</button>
+                        <div id="O-actions">
+                            <span>Share</span>
+                            <span>Like</span>
+                        </div>
+                    </div>
+                    <img src="/img/pingky.png" alt="">
+                    <div id="product-info">
+                        <h4>Pingky</h4>
+                        <p>Cute bed set </p>
+                        <h5>Rp 7.000.000</h5>
+
+                    </div>
+                </div>
+
+                <div id="O-Card">
+                    <div id="O-overlay">
+                        <button>Add to cart</button>
+                        <div id="O-actions">
+                            <span>Share</span>
+                            <span>Like</span>
+                        </div>
+                    </div>
+                    <img src="/img/potty.png" alt="">
+                    <div id="product-info">
+                        <h4>Potty</h4>
+                        <p>Cute bed set </p>
+                        <h5>Rp 500.000</h5>
+
+                    </div>
+                </div>
 
 
+            </div>
+            <button id="O-btn">Show More</button>
+        </div>
+    </section>
+    <section id="Explore">
+        <div id="E-Container">
+            <div id="E-Details">
+                <h3> 50+ Beautiful rooms inspiration</h3>
+                <p>Our designer already made a lot of beautifulprototype rooms that inspire you</p>
+                <button id="Buy-Now">Explore More</button>
+            </div>
+            <div id="E-Img">
+                <button id="left">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+                <div id="slides">
+                    <img src="/img/em1.png" alt="">
+                    <img src="/img/em2.png" alt="">
+                    <img src="/img/em3.png" alt="">
+                    <img src="/img/em4.png" alt="">
+                </div>
+                <div id="slide-info">
+                    <p id="slide-number"></p>
+                    <h3 id="slide-title"></h3>
+                </div>
+                <button id="next">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
             </div>
         </div>
     </section>
 
 
+    <section id="Gallery">
+        <div id="G-head">
+            <p>Share your setup with</p>
+            <h2>#FuniroFurniture</h2>
+        </div>
+
+        <div id="G-grid">
+            <div class="g-box"><img src="img/Rectangle 1.png" alt=""></div>
+            <div class="g-box"><img src="img/em4.png" alt=""></div>
+            <div class="g-box"><img src="/img/Rectangle 3.png" alt=""></div>
+            <div class="g-box"><img src="/img/Rectangle 4.png" alt=""></div>
+            <div class="g-box"><img src="img/Rectangle 5.png" alt=""></div>
+        </div>
+        <p id="G-p">Transform your house into a home with timeless furniture and elegant designs.</p>
+    </section>
+    <footer id="footer">
+        <div id="footer-top">
+            <div id="footer-col">
+                <h3>Funiro</h3>
+                <p>400 University Drive Suite 200 Coral Gables,<br>
+                    FL 33134 USA</p>
+            </div>
+            <div class="footer-col">
+                <h5>Links</h5>
+                <a href="">Home</a>
+                <a href="">Shop</a>
+                <a href="">About</a>
+                <a href="">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h5>Help</h5>
+                <a href="">Payment Options</a>
+                <a href="">Returns</a>
+                <a href="">Privacy Policies</a>
+            </div>
+            <div class="footer-col">
+                <h5>Newsletter</h5>
+
+                <div id="newsletter">
+                    <input type="email" placeholder="Enter Your Email Address">
+                    <button>SUBSCRIBE</button>
+                </div>
+            </div>
+
+        </div>
+        <hr>
+
+        <p id="copyright">
+            2026 Funiro. All rights reserved | ManuAnand
+        </p>
+    </footer>
 
 
 
@@ -159,8 +298,75 @@
 
 
 
+    <script>
+        const slides = document.getElementById("slides")
+        const next = document.getElementById("next")
+        const totalSlides = document.querySelectorAll('#slides img').length;
+        const slideNumber = document.getElementById("slide-number");
+        const slideTitle = document.getElementById("slide-title");
+        const left = document.getElementById("left");
+        const slideInfo = document.getElementById("slide-info");
 
 
+        let index = 0;
+        next.addEventListener('click', () => {
+
+            index++;
+
+            if (index >= totalSlides) {
+                index = 0;
+            }
+
+            updateSlide();
+        });
+
+        left.addEventListener('click', () => {
+
+            index--;
+
+            if (index < 0) {
+                index = totalSlides - 1;
+            }
+
+            updateSlide();
+        });
+
+        const roomData = [
+            {
+                number: "01 — Bed Room",
+                title: "Inner Peace"
+            },
+            {
+                number: "02 — Living Room",
+                title: "Modern Living"
+            },
+            {
+                number: "03 — Dining Room",
+                title: "Luxury Dining"
+            },
+            {
+                number: "04 — Office Room",
+                title: "Minimal Workspace"
+            }
+        ];
+        function updateSlide() {
+
+            slides.style.transform =
+                `translateX(-${index * 400}px)`;
+
+            slideNumber.textContent = roomData[index].number;
+            slideTitle.textContent = roomData[index].title;
+            slideInfo.classList.remove("active");
+
+            setTimeout(() => {
+                slideInfo.classList.add("active");
+            }, 50);
+        }
+
+        updateSlide();
+
+
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
         integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
         crossorigin="anonymous"></script>
