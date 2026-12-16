@@ -4,375 +4,376 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <title>Funiro — Furniture &amp; Home Inspiration</title>
+    <link rel="icon" href="img/Meubel House_Logos-05.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="icon" href="/img/Meubel House_Logos-05.png">
-    <title>Funiro</title>
-
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
 </head>
 
 <body>
-    <div id="container">
-        <nav>
-            <div id="logo"><img src="/img/Meubel House_Logos-05.png" alt=""><span id="Logo-Name">Funiro</span></div>
-            <div id="nav1">
+    <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#hero" class="brand-logo" aria-label="Funiro home">
+                <img src="img/Meubel House_Logos-05.png" alt="" width="50" height="32">
+                <span class="brand-name">Funiro</span>
+            </a>
+
+            <nav class="primary-nav" aria-label="Primary">
                 <ul>
-                    <li> <a href="">Home</a></li>
-                    <li> <a href="">Shop</a></li>
-                    <li> <a href=""> <a href="">About</a></li>
-                    <li> <a href=""> <a href="">Contact</a></li>
+                    <li><a href="#hero" class="nav-link is-active" data-section="hero">Home</a></li>
+                    <li><a href="#our-product" class="nav-link" data-section="our-product">Shop</a></li>
+                    <li><a href="#explore" class="nav-link" data-section="explore">About</a></li>
+                    <li><a href="#footer" class="nav-link" data-section="footer">Contact</a></li>
                 </ul>
-            </div>
-            <div id="nav2">
-                <ul>
-                    <li><a href=""><i class="bi bi-person-circle"></i></a></li>
-                    <li> <a href=""><i class="bi bi-search"></i></a></li>
-                    <li> <a href=""><i class="bi bi-heart"></i></a></li>
-                    <li> <a href=""><i class="bi bi-cart3"></i></a></li>
-                </ul>
-            </div>
-        </nav>
-    </div>
+            </nav>
 
-    <div id="Hero">
-        <div id="Y-box">
-            <h6>New Arrival</h6>
-            <h2>Discover Our<br>New Collection</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet ex suscipit porro. Magni porro harum
-                voluptas beatae esse ea mollitia.</p>
-            <button id="Buy-Now">Buy Now</button>
-        </div>
-    </div>
-
-    <section id="Browse-Section">
-        <div id="B-Head">
-            <h3>Browse The Range</h3>
-            <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-        <div>
-            <div id="BS-icntr">
-                <div id="Ibox"><img src="/img/Dining.png" alt="">
-                    <h5>Dining</h5>
-                </div>
-                <div id="Ibox"><img src="/img/Living.png" alt="">
-                    <h5>Living</h5>
-                </div>
-                <div id="Ibox"><img src="/img/Bedroom.png" alt="">
-                    <h5>Bedroom</h5>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="Our-Product">
-        <div>
-            <h3>OUR PRODUCTS</h3>
-            <div id="O-Product">
-                <div id="O-Card">
-                    <div id="O-overlay">
-                        <button>Add to cart</button>
-                        <div id="O-actions">
-                            <span>Share</span>
-                            <span>Like</span>
-                        </div>
-                    </div>
-                    <img src="/img/O-1.png" alt="">
-                    <div id="product-info">
-                        <h4>Syltherine</h4>
-                        <p>Stylish cafe chair</p>
-                        <h5>Rp 2.500.000</h5>
-                    </div>
-                </div>
-
-                <div id="O-Card">
-                    <div id="O-overlay">
-                        <button>Add to cart</button>
-                        <div id="O-actions">
-                            <span>Share</span>
-                            <span>Like</span>
-                        </div>
-                    </div>
-                    <img src="/img/O-2.png" alt="">
-                    <div id="product-info">
-                        <h4>Leviosa</h4>
-                        <p>Stylish cafe chair</p>
-                        <h5>Rp 2.500.000</h5>
-                    </div>
-                </div>
-
-                <div id="O-Card">
-                    <div id="O-overlay">
-                        <button>Add to cart</button>
-                        <div id="O-actions">
-                            <span>Share</span>
-                            <span>Like</span>
-                        </div>
-                    </div>
-                    <img src="/img/O-3.png" alt="">
-                    <div id="product-info">
-                        <h4>Lolito</h4>
-                        <p>Luxury big sofa</p>
-                        <h5>Rp 7.000.000 </h5>
-                    </div>
-                </div>
-
-                <div id="O-Card">
-                    <div id="O-overlay">
-                        <button>Add to cart</button>
-                        <div id="O-actions">
-                            <span>Share</span>
-                            <span>Like</span>
-                        </div>
-                    </div>
-                    <img src="/img/O-4.png" alt="">
-                    <div id="product-info">
-                        <h4>Respira</h4>
-                        <p>Outdoor bartable and stool</p>
-                        <h5>Rp 500.000 </h5>
-
-                    </div>
-                </div>
-
-                <div id="O-Card">
-                    <div id="O-overlay">
-                        <button>Add to cart</button>
-                        <div id="O-actions">
-                            <span>Share</span>
-                            <span>Like</span>
-                        </div>
-                    </div>
-                    <img src="/img/Grifo.png" alt="">
-                    <div id="product-info">
-                        <h4>Grifo</h4>
-                        <p>Night lamp</p>
-                        <h5>Rp 1.500.000 </h5>
-
-                    </div>
-                </div>
-
-                <div id="O-Card">
-                    <div id="O-overlay">
-                        <button>Add to cart</button>
-                        <div id="O-actions">
-                            <span>Share</span>
-                            <span>Like</span>
-                        </div>
-                    </div>
-                    <img src="/img/muggo.png" alt="">
-                    <div id="product-info">
-                        <h4>Muggo</h4>
-                        <p>Small mug</p>
-                        <h5>Rp 150.000 </h5>
-
-                    </div>
-                </div>
-
-                <div id="O-Card">
-                    <div id="O-overlay">
-                        <button>Add to cart</button>
-                        <div id="O-actions">
-                            <span>Share</span>
-                            <span>Like</span>
-                        </div>
-                    </div>
-                    <img src="/img/pingky.png" alt="">
-                    <div id="product-info">
-                        <h4>Pingky</h4>
-                        <p>Cute bed set </p>
-                        <h5>Rp 7.000.000</h5>
-
-                    </div>
-                </div>
-
-                <div id="O-Card">
-                    <div id="O-overlay">
-                        <button>Add to cart</button>
-                        <div id="O-actions">
-                            <span>Share</span>
-                            <span>Like</span>
-                        </div>
-                    </div>
-                    <img src="/img/potty.png" alt="">
-                    <div id="product-info">
-                        <h4>Potty</h4>
-                        <p>Cute bed set </p>
-                        <h5>Rp 500.000</h5>
-
-                    </div>
-                </div>
-
-
-            </div>
-            <button id="O-btn">Show More</button>
-        </div>
-    </section>
-    <section id="Explore">
-        <div id="E-Container">
-            <div id="E-Details">
-                <h3> 50+ Beautiful rooms inspiration</h3>
-                <p>Our designer already made a lot of beautifulprototype rooms that inspire you</p>
-                <button id="Buy-Now">Explore More</button>
-            </div>
-            <div id="E-Img">
-                <button id="left">
-                    <i class="bi bi-chevron-left"></i>
+            <div class="header-actions">
+                <button type="button" class="icon-btn" id="open-account-btn" aria-label="Account demo" aria-controls="account-dialog">
+                    <i class="bi bi-person-circle" aria-hidden="true"></i>
                 </button>
-                <div id="slides">
-                    <img src="/img/em1.png" alt="">
-                    <img src="/img/em2.png" alt="">
-                    <img src="/img/em3.png" alt="">
-                    <img src="/img/em4.png" alt="">
-                </div>
-                <div id="slide-info">
-                    <p id="slide-number"></p>
-                    <h3 id="slide-title"></h3>
-                </div>
-                <button id="next">
-                    <i class="bi bi-chevron-right"></i>
+                <button type="button" class="icon-btn" id="focus-search-btn" aria-label="Search products">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="icon-btn" id="open-wishlist-btn" aria-label="Open wishlist" aria-controls="wishlist-dialog">
+                    <i class="bi bi-heart" aria-hidden="true"></i>
+                    <span class="badge-count" id="wishlist-count" hidden>0</span>
+                </button>
+                <button type="button" class="icon-btn" id="open-cart-btn" aria-label="Open shopping cart" aria-controls="cart-dialog">
+                    <i class="bi bi-cart3" aria-hidden="true"></i>
+                    <span class="badge-count" id="cart-count" hidden>0</span>
+                </button>
+                <button type="button" class="icon-btn mobile-menu-btn" id="open-mobile-nav-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-dialog">
+                    <i class="bi bi-list" aria-hidden="true"></i>
                 </button>
             </div>
         </div>
-    </section>
+    </header>
 
-
-    <section id="Gallery">
-        <div id="G-head">
-            <p>Share your setup with</p>
-            <h2>#FuniroFurniture</h2>
-        </div>
-
-        <div id="G-grid">
-            <div class="g-box"><img src="img/Rectangle 1.png" alt=""></div>
-            <div class="g-box"><img src="img/em4.png" alt=""></div>
-            <div class="g-box"><img src="/img/Rectangle 3.png" alt=""></div>
-            <div class="g-box"><img src="/img/Rectangle 4.png" alt=""></div>
-            <div class="g-box"><img src="img/Rectangle 5.png" alt=""></div>
-        </div>
-        <p id="G-p">Transform your house into a home with timeless furniture and elegant designs.</p>
-    </section>
-    <footer id="footer">
-        <div id="footer-top">
-            <div id="footer-col">
-                <h3>Funiro</h3>
-                <p>400 University Drive Suite 200 Coral Gables,<br>
-                    FL 33134 USA</p>
+    <main id="main-content">
+        <section id="hero" class="hero-section">
+            <div class="hero-card" id="y-box">
+                <p class="hero-eyebrow">New Arrival</p>
+                <h1>Discover Our<br>New Collection</h1>
+                <p class="hero-copy">Curated chairs, sofas, lighting, and home accents crafted to bring warmth and calm to everyday living spaces.</p>
+                <a href="#our-product" class="btn-primary" id="hero-buy-now">Buy Now</a>
             </div>
-            <div class="footer-col">
-                <h5>Links</h5>
-                <a href="">Home</a>
-                <a href="">Shop</a>
-                <a href="">About</a>
-                <a href="">Contact</a>
-            </div>
-            <div class="footer-col">
-                <h5>Help</h5>
-                <a href="">Payment Options</a>
-                <a href="">Returns</a>
-                <a href="">Privacy Policies</a>
-            </div>
-            <div class="footer-col">
-                <h5>Newsletter</h5>
+        </section>
 
-                <div id="newsletter">
-                    <input type="email" placeholder="Enter Your Email Address">
-                    <button>SUBSCRIBE</button>
+        <section id="browse-section" class="browse-section" aria-labelledby="browse-heading">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="browse-heading">Browse The Range</h2>
+                    <p>Explore furniture by room to filter our signature collection.</p>
+                </div>
+
+                <div class="range-grid" id="range-grid">
+                    <button type="button" class="range-card" data-category="Dining" aria-pressed="false">
+                        <div class="range-media">
+                            <img src="img/Dining.png" alt="Dining room furniture collection" width="381" height="480">
+                        </div>
+                        <span class="range-title">Dining</span>
+                    </button>
+
+                    <button type="button" class="range-card" data-category="Living" aria-pressed="false">
+                        <div class="range-media">
+                            <img src="img/Living.png" alt="Living room furniture collection" width="381" height="480">
+                        </div>
+                        <span class="range-title">Living</span>
+                    </button>
+
+                    <button type="button" class="range-card" data-category="Bedroom" aria-pressed="false">
+                        <div class="range-media">
+                            <img src="img/Bedroom.png" alt="Bedroom furniture collection" width="381" height="480">
+                        </div>
+                        <span class="range-title">Bedroom</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="our-product" class="products-section" aria-labelledby="products-heading">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="products-heading">Our Products</h2>
+                </div>
+
+                <div class="shop-toolbar">
+                    <div class="category-filters" role="group" aria-label="Filter products by room category">
+                        <button type="button" class="filter-pill is-active" data-filter="All" aria-pressed="true">All</button>
+                        <button type="button" class="filter-pill" data-filter="Dining" aria-pressed="false">Dining</button>
+                        <button type="button" class="filter-pill" data-filter="Living" aria-pressed="false">Living</button>
+                        <button type="button" class="filter-pill" data-filter="Bedroom" aria-pressed="false">Bedroom</button>
+                    </div>
+
+                    <search class="product-search">
+                        <form id="product-search-form" role="search">
+                            <label for="product-search-input" class="visually-hidden">Search products</label>
+                            <div class="search-input-wrap">
+                                <i class="bi bi-search search-icon" aria-hidden="true"></i>
+                                <input
+                                    type="search"
+                                    id="product-search-input"
+                                    name="q"
+                                    placeholder="Search furniture (e.g., chair, sofa, lamp)..."
+                                    autocomplete="off"
+                                    autocorrect="off"
+                                    autocapitalize="none"
+                                    spellcheck="false"
+                                >
+                                <button type="button" id="clear-search-btn" class="clear-search-btn" aria-label="Clear search" hidden>
+                                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </search>
+                </div>
+
+                <p class="results-summary" id="results-summary" aria-live="polite">Showing 8 of 8 products</p>
+
+                <div class="products-grid" id="products-grid"></div>
+
+                <div class="empty-products" id="empty-products" hidden>
+                    <p>No furniture pieces matched your current search or filter.</p>
+                    <button type="button" class="btn-outline" id="reset-filters-btn">Show All Products</button>
+                </div>
+
+                <div class="products-footer">
+                    <button type="button" class="btn-outline" id="show-more-btn" hidden>Show More</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="explore" class="explore-section" aria-labelledby="explore-heading">
+            <div class="explore-container">
+                <div class="explore-details">
+                    <h2 id="explore-heading">50+ Beautiful rooms inspiration</h2>
+                    <p>Our designer already made a lot of beautiful prototype rooms that inspire you</p>
+                    <a href="#gallery" class="btn-primary" id="explore-more-btn">Explore More</a>
+                </div>
+
+                <div class="carousel" id="room-carousel" role="region" aria-roledescription="carousel" aria-label="Room inspiration gallery">
+                    <div class="carousel-viewport" id="carousel-viewport">
+                        <div class="carousel-track" id="slides">
+                            <figure class="carousel-slide">
+                                <img src="img/em1.png" alt="Minimalist bedroom setup with warm neutral bedding and framed artwork" width="425" height="433">
+                            </figure>
+                            <figure class="carousel-slide">
+                                <img src="img/em2.png" alt="Bright modern living room with natural light and wooden accents" width="372" height="486">
+                            </figure>
+                            <figure class="carousel-slide">
+                                <img src="img/em3.png" alt="Contemporary dining room with pendant lighting and wood table" width="404" height="582">
+                            </figure>
+                            <figure class="carousel-slide">
+                                <img src="img/em4.png" alt="Minimal home office desk space with warm wood tones" width="295" height="392">
+                            </figure>
+                        </div>
+
+                        <div class="slide-info active" id="slide-info" aria-live="polite">
+                            <p id="slide-number">01 — Bed Room</p>
+                            <h3 id="slide-title">Inner Peace</h3>
+                        </div>
+
+                        <button type="button" class="carousel-btn carousel-btn-prev" id="carousel-prev" aria-label="Previous room slide">
+                            <i class="bi bi-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" class="carousel-btn carousel-btn-next" id="carousel-next" aria-label="Next room slide">
+                            <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+
+                    <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Choose a room inspiration slide">
+                        <button type="button" class="carousel-dot is-active" data-slide="0" aria-label="Slide 1: Bed Room" aria-current="true"></button>
+                        <button type="button" class="carousel-dot" data-slide="1" aria-label="Slide 2: Living Room" aria-current="false"></button>
+                        <button type="button" class="carousel-dot" data-slide="2" aria-label="Slide 3: Dining Room" aria-current="false"></button>
+                        <button type="button" class="carousel-dot" data-slide="3" aria-label="Slide 4: Office Room" aria-current="false"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section" aria-labelledby="gallery-heading">
+            <div class="section-container">
+                <div class="gallery-head">
+                    <p>Share your setup with</p>
+                    <h2 id="gallery-heading">#FuniroFurniture</h2>
+                </div>
+
+                <div class="gallery-grid" id="gallery-grid">
+                    <figure class="g-box g-box-1">
+                        <img src="img/Rectangle 1.png" alt="Bright Scandinavian living corner with shelving and armchair" width="372" height="486">
+                    </figure>
+                    <figure class="g-box g-box-2">
+                        <img src="img/em4.png" alt="Minimal wooden workspace with desk accessories" width="295" height="392">
+                    </figure>
+                    <figure class="g-box g-box-3">
+                        <img src="img/Rectangle 3.png" alt="Dining table set with ceramic tableware and wooden chairs" width="290" height="348">
+                    </figure>
+                    <figure class="g-box g-box-4">
+                        <img src="img/Rectangle 4.png" alt="Cozy bedroom interior with soft textiles and side table" width="295" height="392">
+                    </figure>
+                    <figure class="g-box g-box-5">
+                        <img src="img/Rectangle 5.png" alt="Modern kitchen and dining wall shelf arrangement" width="262" height="433">
+                    </figure>
+                </div>
+
+                <p class="gallery-caption">Transform your house into a home with timeless furniture and elegant designs.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="site-footer">
+        <div class="section-container">
+            <div class="footer-top">
+                <div class="footer-col footer-brand">
+                    <h3>Funiro.</h3>
+                    <address>
+                        400 University Drive Suite 200 Coral Gables,<br>
+                        FL 33134 USA
+                    </address>
+                </div>
+
+                <nav class="footer-col" aria-label="Footer navigation">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#our-product">Shop</a></li>
+                        <li><a href="#explore">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><button type="button" class="footer-text-btn" data-policy="payment">Payment Options</button></li>
+                        <li><button type="button" class="footer-text-btn" data-policy="returns">Returns</button></li>
+                        <li><button type="button" class="footer-text-btn" data-policy="privacy">Privacy Policies</button></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <form id="newsletter-form" novalidate>
+                        <label for="newsletter-email" class="visually-hidden">Email Address</label>
+                        <div class="newsletter-row">
+                            <input
+                                type="email"
+                                id="newsletter-email"
+                                name="email"
+                                placeholder="Enter Your Email Address"
+                                autocomplete="email"
+                                autocorrect="off"
+                                autocapitalize="none"
+                                spellcheck="false"
+                                required
+                                aria-describedby="newsletter-feedback"
+                            >
+                            <button type="submit" id="newsletter-submit">SUBSCRIBE</button>
+                        </div>
+                        <p id="newsletter-feedback" class="newsletter-feedback" aria-live="polite"></p>
+                    </form>
                 </div>
             </div>
 
-        </div>
-        <hr>
+            <hr>
 
-        <p id="copyright">
-            2026 Funiro. All rights reserved | ManuAnand
-        </p>
+            <p class="copyright">
+                2026 Funiro. All rights reserved | ManuAnand
+            </p>
+        </div>
     </footer>
 
+    <!-- Cart Drawer Dialog -->
+    <dialog id="cart-dialog" class="drawer-dialog" closedby="any" aria-labelledby="cart-dialog-title">
+        <div class="drawer-panel">
+            <div class="drawer-header">
+                <h1 id="cart-dialog-title">Shopping Cart</h1>
+                <button type="button" class="dialog-close-btn" id="close-cart-btn" aria-label="Close shopping cart" autofocus>
+                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                </button>
+            </div>
 
+            <div class="drawer-body" id="cart-items-container"></div>
 
+            <div class="drawer-footer" id="cart-footer" hidden>
+                <div class="cart-summary-row">
+                    <span>Items</span>
+                    <strong id="cart-total-qty">0</strong>
+                </div>
+                <div class="cart-summary-row cart-subtotal-row">
+                    <span>Subtotal</span>
+                    <strong id="cart-subtotal">Rp 0</strong>
+                </div>
+                <p class="demo-disclaimer">Frontend demo only — no real payment or order processing takes place.</p>
+                <div class="drawer-footer-actions">
+                    <button type="button" class="btn-outline btn-sm" id="clear-cart-btn">Clear Cart</button>
+                    <button type="button" class="btn-primary btn-sm" id="demo-checkout-btn">Checkout (Demo)</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
 
+    <!-- Wishlist Drawer Dialog -->
+    <dialog id="wishlist-dialog" class="drawer-dialog" closedby="any" aria-labelledby="wishlist-dialog-title">
+        <div class="drawer-panel">
+            <div class="drawer-header">
+                <h1 id="wishlist-dialog-title">Wishlist</h1>
+                <button type="button" class="dialog-close-btn" id="close-wishlist-btn" aria-label="Close wishlist" autofocus>
+                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                </button>
+            </div>
 
+            <div class="drawer-body" id="wishlist-items-container"></div>
 
+            <div class="drawer-footer" id="wishlist-footer" hidden>
+                <button type="button" class="btn-outline btn-sm btn-full" id="clear-wishlist-btn">Clear Wishlist</button>
+            </div>
+        </div>
+    </dialog>
 
+    <!-- Account / Info / Policy Modal Dialog -->
+    <dialog id="info-dialog" class="modal-dialog" closedby="any" aria-labelledby="info-dialog-title">
+        <div class="modal-panel">
+            <div class="modal-header">
+                <h1 id="info-dialog-title">Information</h1>
+                <button type="button" class="dialog-close-btn" id="close-info-btn" aria-label="Close dialog" autofocus>
+                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="info-dialog-body"></div>
+        </div>
+    </dialog>
 
-    <script>
-        const slides = document.getElementById("slides")
-        const next = document.getElementById("next")
-        const totalSlides = document.querySelectorAll('#slides img').length;
-        const slideNumber = document.getElementById("slide-number");
-        const slideTitle = document.getElementById("slide-title");
-        const left = document.getElementById("left");
-        const slideInfo = document.getElementById("slide-info");
+    <!-- Mobile Navigation Drawer Dialog -->
+    <dialog id="mobile-nav-dialog" class="drawer-dialog drawer-left" closedby="any" aria-labelledby="mobile-nav-title">
+        <div class="drawer-panel">
+            <div class="drawer-header">
+                <h1 id="mobile-nav-title">Menu</h1>
+                <button type="button" class="dialog-close-btn" id="close-mobile-nav-btn" aria-label="Close navigation menu" autofocus>
+                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                </button>
+            </div>
+            <nav class="mobile-nav-list" aria-label="Mobile">
+                <ul>
+                    <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+                    <li><a href="#our-product" class="mobile-nav-link">Shop</a></li>
+                    <li><a href="#explore" class="mobile-nav-link">About</a></li>
+                    <li><a href="#footer" class="mobile-nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </dialog>
 
-
-        let index = 0;
-        next.addEventListener('click', () => {
-
-            index++;
-
-            if (index >= totalSlides) {
-                index = 0;
-            }
-
-            updateSlide();
-        });
-
-        left.addEventListener('click', () => {
-
-            index--;
-
-            if (index < 0) {
-                index = totalSlides - 1;
-            }
-
-            updateSlide();
-        });
-
-        const roomData = [
-            {
-                number: "01 — Bed Room",
-                title: "Inner Peace"
-            },
-            {
-                number: "02 — Living Room",
-                title: "Modern Living"
-            },
-            {
-                number: "03 — Dining Room",
-                title: "Luxury Dining"
-            },
-            {
-                number: "04 — Office Room",
-                title: "Minimal Workspace"
-            }
-        ];
-        function updateSlide() {
-
-            slides.style.transform =
-                `translateX(-${index * 400}px)`;
-
-            slideNumber.textContent = roomData[index].number;
-            slideTitle.textContent = roomData[index].title;
-            slideInfo.classList.remove("active");
-
-            setTimeout(() => {
-                slideInfo.classList.add("active");
-            }, 50);
-        }
-
-        updateSlide();
-
-
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
-        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
-        crossorigin="anonymous"></script>
+    <!-- Live Status Toast -->
+    <div class="toast-region" aria-live="polite" aria-atomic="true">
+        <div class="toast-pill" id="toast-message" hidden></div>
+    </div>
 </body>
 
 </html>
